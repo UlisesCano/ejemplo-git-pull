@@ -1,2 +1,2 @@
-# ejemplo-git-pull
+# Repositorio para trabajar con git pull
 Para practica del comando git pull.
